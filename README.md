@@ -1,2 +1,4 @@
 # GTA V map tiles
-Repository statica per le tile XYZ della mappa GTA V usata da Leaflet. Le tile sono nella directory `tiles/` alla root e non richiedono una web app o un processo di build.
+A static repository for the XYZ map tiles of GTA V used by Leaflet. The tiles are located in the `tiles/` directory at the root.
+
+[Original Map](https://www.gta5-mods.com/misc/atlas-colored-map-16k-that-also-works-in-radar)
