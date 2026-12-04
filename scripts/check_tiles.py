@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TILES = ROOT / "tiles"
 MANIFEST = ROOT / "tile-manifest.json"
-EXPECTED_ZOOMS = set(range(6))
+EXPECTED_ZOOMS = set(range(3, 7))
 
 
 def main():
